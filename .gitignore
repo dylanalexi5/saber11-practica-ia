@@ -1,0 +1,53 @@
+# Fuentes con copyright ICFES: no se versionan
+ICFES/
+
+# Secretos y entornos
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+node_modules/
+
+# Derivados pesados o regenerables
+data/figures/
+data/.cache/
+data/pages/
+data/logs/
+backups/
+data/backups/
+
+# Next.js
+web/.next/
+web/out/
+
+# SO / editor
+.DS_Store
+Thumbs.db
+
+# HTML de revisión autocontenido (imágenes de cuadernillos ICFES): solo local
+data/review/
+
+# Imágenes sueltas de verificación visual durante la ingesta
+data/.*.png
+
+# Android y firma (docs/android/FIRMA_Y_ENTREGA.md §2)
+*.jks
+*.keystore
+*.apk
+*.aab
+dist/
+android/app/
+android/.gradle/
+android/build/
+android/gradle/
+android/build.gradle
+android/settings.gradle
+android/gradle.properties
+android/gradlew
+android/gradlew.bat
+android/manifest-checksum.txt
+android/store_icon.png
+
+# Banco de preguntas derivado de los cuadernillos: se genera en local y no se publica
+data/staging/

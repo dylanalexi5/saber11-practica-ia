@@ -1,0 +1,5 @@
+# Los cuadernillos del ICFES son de uso académico y sin lucro: la app es privada y no se indexa
+# (regla 4 del CLAUDE.md raíz). El passcode ya bloquea el contenido; esto evita además que /login
+# aparezca en buscadores y lleve a nadie hasta aquí.
+User-Agent: *
+Disallow: /

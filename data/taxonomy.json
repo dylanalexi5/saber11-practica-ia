@@ -1,0 +1,100 @@
+{
+  "version": "0.1",
+  "date": "2026-11-20",
+  "_source": "Competencias, afirmaciones y porcentajes: Guía de orientación Saber 11.º 2026-2 (verificado). 'temas' = capa propia, PROPUESTA aún sin validar (docs/07 §3). Las afirmaciones de los cuadernillos vienen redactadas en infinitivo y con variantes ('con base en' / 'basado en'); mapear al id canónico por similitud, no por igualdad de texto.",
+  "levels": ["competencia", "afirmacion", "tema"],
+  "pruebas": {
+    "matematicas": {
+      "competencias": [
+        { "id": "mat.c1", "label": "Interpretación y representación", "weight_pct": 34,
+          "afirmaciones": [ { "id": "mat.a1", "label": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos." } ] },
+        { "id": "mat.c2", "label": "Formulación y ejecución", "weight_pct": 43,
+          "afirmaciones": [ { "id": "mat.a2", "label": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas." } ] },
+        { "id": "mat.c3", "label": "Argumentación", "weight_pct": 23,
+          "afirmaciones": [ { "id": "mat.a3", "label": "Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas." } ] }
+      ],
+      "temas_status": "propuesta",
+      "temas": [
+        "razones_proporciones", "porcentajes", "numeros_reales_potencias", "algebra_ecuaciones", "funciones_lineales_afines",
+        "funciones_cuadraticas_exponenciales", "sucesiones_patrones", "lectura_graficas_tablas", "estadistica_descriptiva",
+        "probabilidad_conteo", "geometria_plana_perimetro_area", "geometria_espacial_volumen", "semejanza_trigonometria"
+      ]
+    },
+    "lectura_critica": {
+      "competencias": [
+        { "id": "lc.c1", "label": "Competencia lectora (comprensión de lectura crítica)", "weight_pct": 100,
+          "afirmaciones": [
+            { "id": "lc.a1", "label": "Identifica y entiende los contenidos locales que conforman un texto.", "weight_pct": 25, "process": "Identificar y ubicar información" },
+            { "id": "lc.a2", "label": "Comprende cómo se articulan las partes de un texto para darle un sentido global.", "weight_pct": 42, "process": "Relacionar e interpretar información" },
+            { "id": "lc.a3", "label": "Reflexiona a partir de un texto y evalúa su contenido.", "weight_pct": 33, "process": "Evaluar y reflexionar sobre el contenido y la forma" }
+          ] }
+      ],
+      "temas_status": "propuesta",
+      "temas": ["texto_literario", "texto_informativo_expositivo", "texto_argumentativo", "texto_discontinuo_grafico_comic", "filosofico_ensayo", "estrategias_discursivas_conectores"]
+    },
+    "sociales": {
+      "competencias": [
+        { "id": "soc.c1", "label": "Pensamiento social", "weight_pct": 30,
+          "afirmaciones": [
+            { "id": "soc.a1", "label": "Comprende modelos conceptuales, sus características y contextos de aplicación." },
+            { "id": "soc.a2", "label": "Comprende dimensiones espaciales y temporales de eventos, problemáticas y prácticas sociales." } ] },
+        { "id": "soc.c2", "label": "Interpretación y análisis de perspectivas", "weight_pct": 40,
+          "afirmaciones": [
+            { "id": "soc.a3", "label": "Contextualiza y evalúa usos de fuentes y argumentos." },
+            { "id": "soc.a4", "label": "Comprende perspectivas de distintos actores y grupos sociales." } ] },
+        { "id": "soc.c3", "label": "Pensamiento reflexivo y sistémico", "weight_pct": 30,
+          "afirmaciones": [
+            { "id": "soc.a5", "label": "Evalúa usos sociales de las ciencias sociales." },
+            { "id": "soc.a6", "label": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas." } ] }
+      ],
+      "temas_status": "propuesta",
+      "temas": ["constitucion_estado_social_derecho", "ramas_poder_organismos_control", "participacion_derechos_mecanismos", "historia_colombia", "historia_universal_contemporanea", "geografia_espacio_territorio", "economia_basica", "fuentes_primarias_argumentos", "perspectivas_conflictos_sociales"]
+    },
+    "ciencias_naturales": {
+      "competencias": [
+        { "id": "cn.c1", "label": "Uso comprensivo del conocimiento científico", "weight_pct": 30,
+          "afirmaciones": [
+            { "id": "cn.a4", "label": "Asocia fenómenos naturales con conceptos propios del conocimiento científico." },
+            { "id": "cn.a5", "label": "Identifica las características de algunos fenómenos de la naturaleza basado en el análisis de información y conceptos propios del conocimiento científico." } ] },
+        { "id": "cn.c2", "label": "Explicación de fenómenos", "weight_pct": 30,
+          "afirmaciones": [
+            { "id": "cn.a1", "label": "Analiza el potencial del uso de recursos naturales o artefactos y sus efectos sobre el entorno y la salud, así como las posibilidades de desarrollo para las comunidades." },
+            { "id": "cn.a2", "label": "Explica cómo ocurren algunos fenómenos de la naturaleza basado en observaciones, patrones y conceptos propios del conocimiento científico." },
+            { "id": "cn.a3", "label": "Modela fenómenos de la naturaleza basado en el análisis de variables, la relación entre dos o más conceptos del conocimiento científico y de la evidencia derivada de investigaciones científicas." } ] },
+        { "id": "cn.c3", "label": "Indagación", "weight_pct": 40,
+          "afirmaciones": [
+            { "id": "cn.a6", "label": "Comprende que a partir de la investigación científica se construyen explicaciones sobre el mundo natural." },
+            { "id": "cn.a7", "label": "Deriva conclusiones para algunos fenómenos de la naturaleza, basándose en conocimientos científicos y en la evidencia de su propia investigación y la de otros." },
+            { "id": "cn.a8", "label": "Observa y relaciona patrones en los datos para evaluar las predicciones." },
+            { "id": "cn.a9", "label": "Utiliza algunas habilidades de pensamiento y de procedimiento para evaluar predicciones." } ] }
+      ],
+      "_nota_asignacion": "La asignación de cn.a1-a9 a competencias sigue las tablas 28-30 de la guía; a5 queda en 'Uso comprensivo' por inferencia (la tabla se corta con 'Continúa'). Confirmar.",
+      "componentes": [
+        { "id": "cn.k.bio", "label": "Componente biológico", "weight_pct": 30 },
+        { "id": "cn.k.fis", "label": "Componente físico", "weight_pct": 30 },
+        { "id": "cn.k.qui", "label": "Componente químico", "weight_pct": 30 },
+        { "id": "cn.k.cts", "label": "Ciencia, tecnología y sociedad (CTS)", "weight_pct": 10 }
+      ],
+      "temas_status": "propuesta",
+      "temas": ["celula_genetica_herencia", "ecologia_evolucion", "fisiologia_organismos", "mecanica_fuerzas_movimiento", "energia_trabajo", "ondas_sonido_luz", "electricidad_circuitos", "materia_estructura_atomica", "reacciones_estequiometria", "mezclas_solubilidad_gases", "metodo_cientifico_datos_graficas", "cts_ambiente_salud"]
+    },
+    "ingles": {
+      "competencias": [
+        { "id": "ing.c1", "label": "Competencia comunicativa en inglés (lectura y uso de la lengua)", "weight_pct": 100,
+          "afirmaciones": [
+            { "id": "ing.p1", "label": "Parte 1 — Conocimiento lexical (emparejar 5 descripciones con 7 palabras A-G)", "weight_pct": 11, "options": 7 },
+            { "id": "ing.p2", "label": "Parte 2 — Conocimiento pragmático (propósito/lugar de un aviso)", "weight_pct": 11, "options": 3 },
+            { "id": "ing.p3", "label": "Parte 3 — Conocimiento comunicativo (completar conversaciones cortas)", "weight_pct": 11, "options": 3 },
+            { "id": "ing.p4", "label": "Parte 4 — Conocimiento gramatical con base en un texto (cloze)", "weight_pct": 18, "options": 3 },
+            { "id": "ing.p5", "label": "Parte 5 — Comprensión de lectura literal", "weight_pct": 16, "options": 3 },
+            { "id": "ing.p6", "label": "Parte 6 — Lectura inferencial (intención del autor, aspectos del texto)", "weight_pct": 11, "options": 4 },
+            { "id": "ing.p7", "label": "Parte 7 — Conocimiento gramatical y lexical con base en un texto (cloze)", "weight_pct": 22, "options": 4 }
+          ] }
+      ],
+      "_nota_partes": "Orden y nº de opciones por parte según la guía 2026-2 (descripción de cada parte); el cuadernillo 2024 confirma partes 1-7. Verificar el mapeo parte→opciones contra el cuadernillo en Fase 1b.",
+      "cefr_levels": ["Pre A1", "A1", "A2", "B1"],
+      "temas_status": "propuesta",
+      "temas": ["vocabulario_cotidiano", "avisos_senales", "conversaciones_funciones_comunicativas", "gramatica_tiempos_verbales", "gramatica_preposiciones_conectores", "lectura_literal", "lectura_inferencial"]
+    }
+  }
+}

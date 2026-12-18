@@ -1,0 +1,10 @@
+pymupdf
+pydantic>=2
+pyyaml
+google-genai
+httpx
+python-dotenv
+supabase
+pytest
+truststore
+pillow
