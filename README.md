@@ -1,5 +1,7 @@
 # Saber 11 · práctica con IA
 
+[![ci](https://github.com/dylanalexi5/saber11-practica-ia/actions/workflows/ci.yml/badge.svg)](https://github.com/dylanalexi5/saber11-practica-ia/actions/workflows/ci.yml)
+
 App móvil para practicar el examen **Saber 11 del ICFES** por prueba, competencia y tema, con simulacros cronometrados, repaso de errores y un tutor con IA que explica por qué una respuesta es correcta. Funciona también sin internet.
 
 > Este repositorio trae **solo el código**. El banco de preguntas no se publica: sale de los cuadernillos del ICFES, que permiten uso académico sin lucro pero no compilarlos ni adaptarlos sin autorización. Los cuadernillos son públicos; con ellos y los scripts de `scripts/` cualquiera puede generar su propio banco en local.
@@ -28,6 +30,13 @@ data/         taxonomía oficial y parámetros del examen
 cp env.example web/.env.local   # completar Supabase, Groq/Gemini y el passcode
 cd web && npm install && npm run dev
 npm test                         # 127 pruebas; la que cruza claves con data/staging se omite sin el banco
+npm run typecheck && npm run lint
+cd .. && pip install -r scripts/requirements.txt && python -m pytest scripts   # pruebas de la ingesta
 ```
+
+GitHub Actions corre las pruebas, los tipos, el lint y el build de la app, y las pruebas de la ingesta, en cada push y pull request.
+
+## Licencia
+El código es MIT ([LICENSE](LICENSE)). La licencia no cubre las preguntas, imágenes ni marcas del ICFES, que no están en este repositorio.
 
 Proyecto de [Dylan Rivera](https://github.com/dylanalexi5). Preguntas y marcas: © ICFES; este repositorio no incluye su contenido.
